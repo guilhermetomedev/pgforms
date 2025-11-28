@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../estilos/media.css">
+    <link rel="stylesheet" href="../estilos/criaconta.css">
+    <title>Página Web</title>
+</head>
+<body>
+    <main>
+        <div class="containermain">
+            <div class="subcontainermain">
+                <h1>Create</h1>
+            </div>
+
+            <div class="content">
+                <form action="" method="post">
+
+                    <!-- NOME -->
+                    <div class="campo">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" minlength="3" maxlength="50" required>
+                    </div>
+
+                    <!-- SOBRENOME -->
+                    <div class="campo">
+                        <label for="sobrenome">Sobrenome:</label>
+                        <input type="text" id="sobrenome" name="sobrenome" minlength="3" maxlength="50" required>
+                    </div>
+
+                    <!-- SENHA -->
+                    <div class="campo">
+                        <label for="password1">Crie sua Senha:</label>
+                        <input type="password" id="password1" name="password1" minlength="8" placeholder="mínimo 8 caracteres" required>
+                    </div>
+
+                    <!-- CONFIRMAR SENHA -->
+                    <div class="campo">
+                        <label for="password2">Digite sua Senha:</label>
+                        <input type="password" id="password2" name="password2" minlength="8" placeholder="confirmar senha" required>
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="campo">
+                        <label for="email">E-mail:</label>
+                        <input type="email" name="email" id="email" placeholder="seuemail@gmail.com" required>
+                    </div>
+
+                    
+                    <div class="campo" id="campogenero"> <label>Gênero:</label> 
+                        <div><input type="radio" name="genero" value="homem" required> 
+                            <label for="">Homem</label> 
+                            <input type="radio" name="genero" value="mulher" required> 
+                            <label for="">Mulher</label> 
+                        </div> 
+                    </div> 
+                    <textarea name="mensagem" id="mensagem" rows="5" cols="30" maxlength="500" placeholder="Deixe sua mensagem aqui...">
+                    </textarea>
+
+                    <!-- BOTÃO -->
+                    <div class="campofinalizacao">
+                        <button type="submit">Criar Conta</button>
+                        <p>Possui uma conta existente? <a href="../index.html">Acesse aqui</a> para logar.</p>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

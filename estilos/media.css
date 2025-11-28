@@ -1,0 +1,38 @@
+/* config para telas pequenas */
+
+@media screen and (max-width: 610px){
+    .containermain {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        height: 90dvh;
+        transform: translate(-50%, -50%);
+    }
+
+    .content {
+        width: 100%;
+        max-height: 80%;
+    }
+    
+    form {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+        margin-top: 20px;
+        gap: 1.5rem;
+    }
+}
+
+/* config para telas acima de 1200px */
+
+@media screen and (min-width: 1200px){
+    main {
+        background: #007BF5 url(../abstract-blue-background_1182-594.avif) no-repeat center center fixed;
+        background-size: cover;
+    }
+
+    .containermain {
+        background-color: rgba(245, 245, 245, 0.692);
+    }
+}

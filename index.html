@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/main.css">
+    <link rel="stylesheet" href="estilos/media.css">
+    <title>Página Web</title>
+</head>
+<body>
+    <main>
+        <div class="containermain">
+            <div class="subcontainermain">
+                <h1>Login</h1>
+            </div>
+            <div class="content">
+                <form action="" method="post">
+                        <div class="campo">
+                            <label for="username">Nome de Usuário:</label>
+                            <input type="text" id="username" name="username" minlength="20" maxlength="50">
+                        </div>
+                        <div class="campo">
+                            <label for="password">Senha:</label>
+                            <input type="password" id="password" name="password" minlength="8" placeholder="minimo 8 caracteres" required>
+                        </div>
+                        <div class="campocontent">
+                            <label for="rememberme">
+                                <input type="checkbox" id="rememberme" name="rememberme">
+                                Lembrar-me
+                            </label>
+                            <p>Esqueci a minha <a href="createforms/create.html" rel="next" target="_self">senha</a></p>
+                        </div>
+                        <textarea name="mensagem" id="mensagem" rows="8" cols="30" maxlength="500" placeholder="Deixe sua mensagem aqui...">
+                        </textarea>
+                
+                        <div class="campofinalizacao">
+                            <button type="submit">Entrar</button>
+                            <p>Não tem uma conta? <a href="createforms/create.html" rel="next" target="_self">acesse aqui</a> para criar uma</p>
+                        </div>
+                    </form>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
